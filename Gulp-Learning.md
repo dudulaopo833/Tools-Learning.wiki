@@ -2,3 +2,18 @@
 http://www.gulpjs.com.cn/docs/getting-started/
 # Gulp API：
 http://www.gulpjs.com.cn/docs/api/
+# 实战
+## 设置代理：
+自动生成.npmrc文件， 在users目录下面
+$ npm config set proxy http://server:port
+$ npm config set https-proxy http://server:port
+OR $ npm config set proxy=http://127.0.0.1:8087
+如果代理需要认证的话可以这样来设置。
+$ npm config set proxy http://username:password@server:port
+$ npm config set https-proxy http://username:pawword@server:port
+如果代理不支持https的话需要修改npm存放package的网站地址。
+$ npm config set registry "http://registry.npmjs.org/"
+OR $ npm config set registry=http://registry.npmjs.org
+
+## 安装 Gulp : npm install --globl gulp
+## 初始化生成 
