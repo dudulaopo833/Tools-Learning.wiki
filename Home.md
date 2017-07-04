@@ -13,8 +13,7 @@ Git - Repository
 Node.js - npm platform
 yarn - 包依赖管理工具，比npm 好用
 
-Yeoman - 前端自动化工具
-
+Yeoman - 前端脚手架工具
 
 Eslint - javascript或者jsx 代码检查工具
 Stylelint - css 检查工具
