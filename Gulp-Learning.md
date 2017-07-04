@@ -18,7 +18,8 @@ npm config set registry "http://registry.npmjs.org/"
 OR npm config set registry=http://registry.npmjs.org
 
 可以把镜像换成淘宝镜像，会快很多
-npm config set registry 'https://registry.npm.taobao.org'
+npm config set registry “https://registry.npm.taobao.org”
+实验证明， 不用设置proxy，只需要把镜像改成淘宝的，就速度非常快了
 
 ## 安装 Gulp : npm install --globl gulp
 ## 初始化生成： npm init -yes 生成 package.json 文件
