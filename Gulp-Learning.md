@@ -13,9 +13,12 @@ OR npm config set proxy=http://127.0.0.1:8087
 npm config set proxy http://username:password@server:port
 npm config set https-proxy http://username:pawword@server:port
 
-如果代理不支持https的话需要修改npm存放package的网站地址。
+如果代理不支持https的话需要修改npm存放package的网站地址
 npm config set registry "http://registry.npmjs.org/"
 OR npm config set registry=http://registry.npmjs.org
+
+可以把镜像换成淘宝镜像，会快很多
+npm config set registry 'https://registry.npm.taobao.org'
 
 ## 安装 Gulp : npm install --globl gulp
 ## 初始化生成： npm init -yes 生成 package.json 文件
