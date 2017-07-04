@@ -11,7 +11,9 @@ Gulf/Grunt/Webpack - Build Tools
 Git - Repository
 
 Node.js - npm platform
-yarn/yeoman - 包依赖管理工具，比npm 好用
+yarn - 包依赖管理工具，比npm 好用
+
+Yeoman - 前端自动化工具
 
 Sublime(emmet) - Code Tool
 
