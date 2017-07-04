@@ -4,7 +4,7 @@ JQuery - JS former popular structure
 
 React/Angular/Vue - JS popular structure
 
-Saas/Less - CSS
+Saas/Less - CSS编译工具
 
 Gulf/Grunt/Webpack - Build Tools
 
@@ -16,6 +16,8 @@ yarn - 包依赖管理工具，比npm 好用
 Yeoman - 前端自动化工具
 
 Eslint - javascript/jsx 代码检查工具
+
+Babel - 转ES6 到ES5
 
 Sublime(emmet) - Code Tool
 
