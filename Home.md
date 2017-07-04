@@ -12,7 +12,7 @@ Git - Repository
 
 Node.js - npm platform
 
-yarn/yeoman - ?
+yarn/yeoman - 依赖管理工具
 
 Sublime(emmet) - Code Tool
 
