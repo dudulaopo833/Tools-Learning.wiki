@@ -15,8 +15,10 @@ yarn - 包依赖管理工具，比npm 好用
 
 Yeoman - 前端自动化工具
 
-Eslint - javascript或者jsx 代码检查工具
 
+Eslint - javascript或者jsx 代码检查工具
+Stylelint - css 检查工具
+cssnano - css 压缩工具
 Babel - 转ES6 到ES5
 
 Sublime(emmet) - Code Tool
