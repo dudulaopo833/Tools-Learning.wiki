@@ -6,7 +6,7 @@ React/Angular/Vue - JS popular structure
 
 Saas/Less - CSS编译工具
 
-Gulf/Grunt/Webpack - Build Tools
+Grunt/Gulf/Webpack - Build Tools, 一个比一个好用
 
 Git - Repository
 
