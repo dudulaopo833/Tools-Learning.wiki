@@ -4,44 +4,41 @@ http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b0
 
 # Command: 
 ## Init Git Desktop
-//Configure the user which will be used by git
-//Of course you should use your name
-	$ git config --global user.name "43889543"
-// Same for the email address
-	$ git config --global user.email "levi.w.li@hsbc.com.cn"
-// Set default so that all changes are always pushed to the repository
-	$ git config -- list
+1. //Configure the user which will be used by git
+2. //Of course you should use your name
+3. 	$ git config --global user.name "xxxxx"
+4. // Same for the email address
+5.	$ git config --global user.email "xxxx@xxx.xxx.xx"
+6. // Set default so that all changes are always pushed to the repository
+7.	$ git config -- list
 
 ## Local Command:
-初始化Git仓库: $ git init
-添加多个文件: $ git add filename / $ git add -A
-提交到版本库：$ git commit –m “xxxx”
-查看状态：$ git status
-查看修改内容：$ git diff filename / $ git diff HEAD -- filename
-查看提交历史：$ git log / $ git log --pretty=oneline --abbrev-commit/ $ git log --graph
-查看命令历史：$ git reflog
-丢弃工作区的修改: $ git checkout -- filename
-丢弃暂存区修改: $ git reset HEAD file
-版本回退：$ git reset --hard commit_id / $ git reset --hard HEAD^ / $ git reset --hard tagName
-删除版本库文件：$ git rm  then $ git commit
-删除错了：$ git checkout – filename
-Tip: $git reset –hard tagName 可以回退到打tag 的那个commit_id.
+1. 初始化Git仓库: $ git init
+2. 添加多个文件: $ git add filename / $ git add -A
+3. 提交到版本库：$ git commit –m “xxxx”
+4. 查看状态：$ git status
+5. 查看修改内容：$ git diff filename / $ git diff HEAD -- filename
+6. 查看提交历史：$ git log / $ git log --pretty=oneline --abbrev-commit/ $ git log --graph
+7. 查看命令历史：$ git reflog
+8. 丢弃工作区的修改: $ git checkout -- filename
+9. 丢弃暂存区修改: $ git reset HEAD file
+10. 版本回退：$ git reset --hard commit_id / $ git reset --hard HEAD^ / $ git reset --hard tagName
+11. 删除版本库文件：$ git rm  then $ git commit
+12. 删除错了：$ git checkout – filename
+13. Tip: $git reset –hard tagName 可以回退到打tag 的那个commit_id.
 
 
 ## Remote Command:
-1 创建ssh key
-$ ssh-keygen -t rsa -C "youremail@example.com"
-添加public key to github Setting/SSH Key
+1. 创建ssh key命令 $ ssh-keygen -t rsa -C "youremail@example.com" 并且添加public key to github Setting/SSH Key
 
-2 跟本地连接起来
-本地连接远程：$ git remote add origin xxxxx
-本地删除远程连接：$ git remote remove origin
+2. 跟本地连接起来
+3. 本地连接远程：$ git remote add origin xxxxx
+4. 本地删除远程连接：$ git remote remove origin
 
 ## Normal Flow with Local and Remote:
-3.1从远程克隆项目：
-$ git clone git@xxx
+1. 从远程克隆项目：$ git clone git@xxx
 
-3.2从本地上传代码：
+2. 从本地上传代码：
 $ git push -u origin master(already set-upstream)
 $ git push origin master(local/master -> origin/master)
 $ git push origin dev(local/dev -> origin/dev)
@@ -50,14 +47,14 @@ Tip :
 a.	Cannnot push to origin/master from local/dev
 b.	Local dev branch connect to remote branch : $ git branch --set-upstream dev origin/dev
 
-3.3查看远程连接：
+3. 查看远程连接：
 $ git remote -v
 origin git@github.com:michaelliao/learngit.git (fetch)
 origin git@github.com:michaelliao/learngit.git (push)
 
 Tip:上面显示了可以抓取和推送的origin的地址。如果没有推送权限，就看不到push 地址。
 
-3.4从远程同步代码：
+4. 从远程同步代码：
 $ git pull
 
 # Project Example:
